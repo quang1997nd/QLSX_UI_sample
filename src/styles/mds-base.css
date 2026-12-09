@@ -1,0 +1,305 @@
+/* ==========================================================================
+   MDS Web Components v2.0 — Base Styles & Layout Utilities
+   ========================================================================== */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #app {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  font-family: var(--font-family);
+  font-size: var(--text-body);
+  line-height: var(--text-body-lh);
+  font-weight: var(--fw-regular);
+  color: var(--text-primary);
+  background: var(--bg-page);
+  font-optical-sizing: auto;
+  font-feature-settings: 'liga' 1, 'calt' 1, 'cv02', 'cv03', 'cv04', 'cv11';
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button, input, select, textarea {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+/* ── Typography Helpers ── */
+.h2 {
+  font-size: var(--text-h2);
+  font-weight: var(--fw-semibold);
+  line-height: var(--text-h2-lh);
+  color: var(--text-primary);
+}
+
+.h3 {
+  font-size: var(--text-h3);
+  font-weight: var(--fw-semibold);
+  line-height: var(--text-h3-lh);
+  color: var(--text-primary);
+}
+
+.tnum {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: 'lnum' 1, 'tnum' 1, 'cv02', 'cv03', 'cv04', 'cv11';
+}
+
+.text-ai-primary {
+  background: var(--ai-grad-600);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* ── App Shell Layout ── */
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background: var(--bg-page);
+}
+
+.body-row {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.main-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  background: var(--bg-page);
+}
+
+.content-wrapper {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: var(--page-gutter);
+  gap: var(--card-col-gap);
+}
+
+/* ── Card Surface (white card on --bg-page: 8px radius, --shadow-card, NO border) ── */
+.card {
+  background: var(--bg-white);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  padding: var(--box-padding);
+  min-width: 0;
+}
+
+/* ── Buttons (MDS Button Medium/Small — neutral hover Neutral Light!) ── */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--btn-gap);
+  height: var(--btn-height);
+  min-width: var(--btn-min-width);
+  padding: 0 var(--btn-px);
+  border-radius: var(--radius-default);
+  border: 1px solid transparent;
+  font-size: var(--text-body);
+  font-weight: var(--fw-medium);
+  line-height: 1;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.btn:focus-visible,
+.btn-icon:focus-visible,
+.btn-icon-white:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--white), 0 0 0 4px var(--stroke-brand);
+}
+
+.btn--primary {
+  background: var(--bg-brand);
+  border-color: var(--bg-brand);
+  color: var(--text-white);
+}
+.btn--primary:hover  { background: var(--bg-brand-hover);   border-color: var(--bg-brand-hover); }
+.btn--primary:active { background: var(--bg-brand-pressed); border-color: var(--bg-brand-pressed); }
+.btn--primary svg    { color: var(--icon-white); }
+
+.btn--neutral {
+  background: var(--bg-white);
+  border-color: var(--stroke-neutral);
+  color: var(--text-primary);
+}
+.btn--neutral:hover  { background: var(--bg-neutral-light); }
+.btn--neutral:active { background: var(--bg-neutral-pressed); }
+.btn--neutral svg    { color: var(--icon-neutral); }
+
+.btn--text-brand {
+  background: transparent;
+  border-color: transparent;
+  color: var(--text-brand);
+  min-width: auto;
+}
+.btn--text-brand:hover  { background: var(--bg-brand-light); }
+.btn--text-brand:active { background: var(--bg-brand-light-pressed); }
+.btn--text-brand svg    { color: var(--icon-brand); }
+
+.btn--text-neutral {
+  background: transparent;
+  border-color: transparent;
+  color: var(--text-primary);
+  min-width: auto;
+}
+.btn--text-neutral:hover  { background: var(--bg-neutral-light); }
+.btn--text-neutral:active { background: var(--bg-neutral-pressed); }
+.btn--text-neutral svg    { color: var(--icon-neutral); }
+
+/* ── Button Icon (32px / 28px — Neutral icon stays --icon-neutral at all states) ── */
+.btn-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--btn-height);
+  height: var(--btn-height);
+  border-radius: var(--radius-default);
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--icon-neutral);
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+.btn-icon:hover  { background: var(--bg-neutral-light); }
+.btn-icon:active { background: var(--bg-neutral-pressed); }
+.btn-icon svg    { color: var(--icon-neutral); }
+
+.btn-icon--outline {
+  background: var(--bg-white);
+  border-color: var(--stroke-neutral);
+}
+.btn-icon--outline:hover  { background: var(--bg-neutral-light); }
+.btn-icon--outline:active { background: var(--bg-neutral-pressed); }
+
+.btn-icon--sm {
+  width: calc(var(--btn-height) - 4px);
+  height: calc(var(--btn-height) - 4px);
+}
+
+/* ── Header White Icon Button ── */
+.btn-icon-white {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--btn-height);
+  height: var(--btn-height);
+  border-radius: var(--radius-default);
+  border: none;
+  background: transparent;
+  color: var(--icon-white);
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background 0.15s ease;
+}
+.btn-icon-white:hover  { background: var(--alpha-white-200); }
+.btn-icon-white:active { background: var(--alpha-white-300); }
+
+/* ── Dropdown Menu (MDS Menu List 6019:42469) ── */
+.dropdown-menu {
+  position: fixed;
+  z-index: var(--z-header-pop);
+  min-width: var(--menu-min-w);
+  padding: var(--menu-pad);
+  background: var(--bg-white);
+  border-radius: var(--menu-radius);
+  box-shadow: var(--shadow-popover);
+  display: flex;
+  flex-direction: column;
+  gap: var(--menu-gap);
+  max-height: 360px;
+  overflow-y: auto;
+}
+
+.dropdown-item {
+  display: flex;
+  align-items: center;
+  gap: var(--menu-item-gap);
+  min-height: var(--menu-item-h);
+  padding: 0 var(--menu-item-px);
+  border-radius: var(--menu-radius);
+  border: none;
+  background: transparent;
+  color: var(--text-primary);
+  font-size: var(--text-body);
+  font-weight: var(--fw-regular);
+  line-height: var(--text-body-lh);
+  text-align: left;
+  cursor: pointer;
+  white-space: nowrap;
+  width: 100%;
+  transition: background 0.12s ease;
+}
+
+.dropdown-item:hover {
+  background: var(--bg-brand-light);
+}
+.dropdown-item:active {
+  background: var(--bg-brand-light-hover);
+}
+.dropdown-item--active {
+  background: var(--bg-brand-light);
+  color: var(--text-brand);
+  font-weight: var(--fw-semibold);
+}
+.dropdown-item--active:hover {
+  background: var(--bg-brand-light-hover);
+}
+.dropdown-item svg {
+  color: var(--icon-neutral);
+  flex-shrink: 0;
+}
+.dropdown-item--active svg {
+  color: var(--icon-brand);
+}
+.dropdown-sep {
+  height: 1px;
+  background: var(--stroke-divider);
+  margin: var(--menu-sep-my) 0;
+  flex-shrink: 0;
+}
+
+/* ── Subtle Scrollbars ── */
+.content-wrapper::-webkit-scrollbar,
+.sidebar-inner::-webkit-scrollbar,
+.table-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.content-wrapper::-webkit-scrollbar-thumb,
+.sidebar-inner::-webkit-scrollbar-thumb,
+.table-scroll::-webkit-scrollbar-thumb {
+  background: var(--neutral-350);
+  border-radius: var(--radius-pill);
+}
+.content-wrapper::-webkit-scrollbar-thumb:hover,
+.sidebar-inner::-webkit-scrollbar-thumb:hover,
+.table-scroll::-webkit-scrollbar-thumb:hover {
+  background: var(--neutral-450);
+}
