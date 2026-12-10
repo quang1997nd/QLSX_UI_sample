@@ -1,0 +1,16 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="meInvoice">
+<path id="Vector" d="M0 24C0 4.8 4.8 0 24 0C43.2 0 48 4.8 48 24C48 43.2 43.2 48 24 48C4.8 48 0 43.2 0 24Z" fill="url(#paint0_linear_0_7)"/>
+<g id="Vector_2">
+<path d="M15 29.1C15.1888 30.8039 16.0493 32.2493 17.3557 33.5557C20.4097 36.6097 25.3612 36.6097 28.4152 33.5557L36.9477 25.0232C38.136 23.8349 38.1664 21.918 37.0164 20.6926C35.8171 19.4147 33.7996 19.3785 32.5553 20.6126L24.3 28.8C21.85 31.2501 17.6326 31.2362 15 29.1Z" fill-rule="evenodd" clip-rule="evenodd" fill="white"/>
+<path d="M12.3 22.5C12.3664 24.0507 13.2094 25.4595 14.3934 26.6435C17.4 29.4 20.9694 29.1522 23.478 26.6435L30.5457 19.5758C31.5542 18.5673 31.5646 16.9353 30.5689 15.9142C29.5841 14.9041 27.9743 14.8613 26.9371 15.8174L20.1207 22.1012C18.0356 24.1863 14.4945 24.4009 12.3 22.5Z" fill-rule="evenodd" clip-rule="evenodd" fill="white"/>
+<path d="M11.0435 16.974C10.9344 18.3147 11.3927 19.693 12.4185 20.7188C14.2727 22.573 17.2789 22.573 19.1331 20.7188L24.8604 14.9915C25.733 14.119 25.733 12.7042 24.8604 11.8317C23.9878 10.9591 22.5731 10.9591 21.7005 11.8317L16.5658 16.9664C15.0413 18.4909 12.5711 18.4934 11.0435 16.974Z" fill-rule="evenodd" clip-rule="evenodd" fill="white"/>
+</g>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_7" x1="24" y1="0" x2="24" y2="48" gradientUnits="userSpaceOnUse">
+<stop stop-color="#3990FF"/>
+<stop offset="1" stop-color="#2662FF"/>
+</linearGradient>
+</defs>
+</svg>

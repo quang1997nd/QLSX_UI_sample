@@ -302,8 +302,8 @@
                   :class="{ 'launcher-recent-tile--current': app.current }"
                   @click="pickApp(app)"
                 >
-                  <span class="launcher-app-icon" :class="`tone-badge--${app.tone}`">
-                    <TIcon :name="app.icon" :size="20" />
+                  <span class="launcher-app-icon">
+                    <AppLogoIcon :name="app.logo" :size="40" />
                     <span v-if="app.badge" class="launcher-tile-badge">{{ app.badge }}</span>
                   </span>
                   <span class="launcher-recent-tile__name">{{ app.label }}</span>
@@ -331,8 +331,8 @@
                   :class="{ 'launcher-app-btn--current': app.current }"
                   @click="pickApp(app)"
                 >
-                  <span class="launcher-app-icon launcher-app-icon--sm" :class="`tone-badge--${app.tone}`">
-                    <TIcon :name="app.icon" :size="16" />
+                  <span class="launcher-app-icon launcher-app-icon--sm">
+                    <AppLogoIcon :name="app.logo" :size="32" />
                     <span v-if="app.badge" class="launcher-tile-badge">{{ app.badge }}</span>
                     <span v-if="app.locked" class="launcher-lock-badge" title="Chưa cấp quyền">
                       <TIcon name="lock" :size="10" />
@@ -1086,6 +1086,7 @@
 <script setup>
 import { ref, computed, nextTick, onMounted, onUnmounted } from 'vue'
 import TIcon from './TIcon.vue'
+import AppLogoIcon from './AppLogoIcon.vue'
 import { fmtNum } from '../utils/number'
 import {
   APP_LAUNCHER_RECENT,
@@ -2279,16 +2280,14 @@ onUnmounted(() => {
   position: relative;
   width: 40px;
   height: 40px;
-  border-radius: var(--radius-default);
   display: inline-flex;
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
 }
 .launcher-app-icon--sm {
-  width: 30px;
-  height: 30px;
-  border-radius: var(--radius-inner);
+  width: 32px;
+  height: 32px;
 }
 .launcher-tile-badge {
   position: absolute;
@@ -2327,7 +2326,7 @@ onUnmounted(() => {
 .launcher-app-btn {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 10px;
   padding: 8px 10px;
   border-radius: var(--radius-default);
   border: 1px solid transparent;

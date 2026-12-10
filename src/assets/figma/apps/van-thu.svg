@@ -1,0 +1,16 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="VanThu">
+<path id="Vector" d="M0 24C0 4.8 4.8 0 24 0C43.2 0 48 4.8 48 24C48 43.2 43.2 48 24 48C4.8 48 0 43.2 0 24Z" fill="url(#paint0_linear_0_10)"/>
+<g id="Group 1000004843">
+<path id="Vector 99" d="M33.6 11.4081V16.344L24.6 19.8C24.6 14.6351 29.2981 11.7955 32.4584 10.5893C33.0212 10.3745 33.6 10.8056 33.6 11.4081Z" fill="white" fill-opacity="0.42"/>
+<path id="Vector 100" d="M13.8 11.4081V16.344L22.8 19.8C22.8 14.6351 18.1019 11.7955 14.9416 10.5893C14.3788 10.3745 13.8 10.8056 13.8 11.4081Z" fill="white" fill-opacity="0.42"/>
+<path id="Vector 101" d="M22.3725 37.4159L11.8537 32.9943C10.8518 32.5731 10.2 31.5922 10.2 30.5053V16.4939C10.2 15.4185 11.2982 14.6925 12.2876 15.1137L22.5899 19.4997C23.4908 19.8833 24.5092 19.8833 25.4102 19.4997L35.7125 15.1137C36.7018 14.6925 37.8 15.4185 37.8 16.4939V30.5053C37.8 31.5922 37.1483 32.5731 36.1463 32.9943L25.6276 37.4159C24.5866 37.8534 23.4134 37.8534 22.3725 37.4159Z" fill="white"/>
+</g>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_10" x1="24" y1="0" x2="24" y2="48" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FF9F58"/>
+<stop offset="1" stop-color="#FF6340"/>
+</linearGradient>
+</defs>
+</svg>

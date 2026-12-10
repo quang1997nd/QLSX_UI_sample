@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="KhoPhim">
+<path id="Vector" d="M0 24C0 4.8 4.8 0 24 0C43.2 0 48 4.8 48 24C48 43.2 43.2 48 24 48C4.8 48 0 43.2 0 24Z" fill="url(#paint0_linear_0_7)"/>
+<path id="Subtract" d="M20.4012 11.8714C18.0012 10.4846 15 12.2167 15 14.9886V33.0102C15.0001 35.7821 18.0012 37.5137 20.4012 36.1268L35.9936 27.1163C38.3919 25.7304 38.3919 22.2685 35.9936 20.8825L20.4012 11.8714ZM29.9908 22.9598L21.5982 18.134C20.7982 17.6739 19.8 18.2514 19.8 19.1742V28.8258C19.8 29.7486 20.7982 30.3261 21.5982 29.8661L29.9908 25.0404C30.7932 24.579 30.7933 23.4212 29.9908 22.9598Z" fill-rule="evenodd" clip-rule="evenodd" fill="white"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_7" x1="24" y1="0" x2="24" y2="48" gradientUnits="userSpaceOnUse">
+<stop stop-color="#7C86FF"/>
+<stop offset="1" stop-color="#4F39F6"/>
+</linearGradient>
+</defs>
+</svg>
